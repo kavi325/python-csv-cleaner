@@ -1,0 +1,6 @@
+name,email,phone
+John Doe,JOHN@EXAMPLE.COM,0771234567
+Jane Smith,jane@example.com,0711234567
+John Duplicate,john@example.com,0771234567
+,invalid-email,0721234567
+Michael Brown,michael@example.com,0751234567
