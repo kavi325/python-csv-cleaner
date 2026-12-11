@@ -136,4 +136,5 @@ All 12 tests currently pass.
 
 ## Author
 
+K.G.K.N.Kaleekotuwa
 Developed as a personal Python software engineering portfolio project.
